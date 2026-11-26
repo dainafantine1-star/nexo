@@ -1,0 +1,1 @@
+CREATE TABLE commerce_attribution(site_id TEXT NOT NULL,order_id INTEGER NOT NULL,contact_id TEXT NOT NULL REFERENCES records(id),outbox_id TEXT NOT NULL REFERENCES whatsapp_outbox(id),journey_id TEXT NOT NULL,window_hours INTEGER NOT NULL,model TEXT NOT NULL,paid_at TEXT NOT NULL,touch_at TEXT NOT NULL,PRIMARY KEY(site_id,order_id));

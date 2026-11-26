@@ -1,0 +1,5 @@
+# Substitua pelo domínio do CRM e configure DNS/TLS na hospedagem.
+crm.seu-dominio {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:4317
+}

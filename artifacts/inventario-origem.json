@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-25",
+  "source": "C:/Users/daina/Documents/NexoCRM",
+  "working_copy": "C:/Users/daina/Documents/NexoCRM-Evolucao",
+  "runtime": "Node 24 + SQLite",
+  "secrets_copied": false,
+  "files": [
+    {
+      "path": "server/server.ts",
+      "sha256": "f451bba57b6b4452e40adfb1ee79c282669e5e9bde081a40e518f7d052bd2907"
+    },
+    {
+      "path": "server/database.ts",
+      "sha256": "6edabc8c1828216ac7acfbf34f7a27bd0fc9899332ac72dee1697f6040f69766"
+    },
+    {
+      "path": "server/wordpress.ts",
+      "sha256": "df89fb375c3acb2d0390b4a91ff6b6017c1f2be7029194ba2d1eb5746e5cd64d"
+    },
+    {
+      "path": "server/google.ts",
+      "sha256": "3eddf92e1d06957df03d119e4af84682a02d8167cfba069a81aef518ddaa2b3b"
+    },
+    {
+      "path": "server/original.ts",
+      "sha256": "62bc09e70c34de0382d3f881241976a736452e40ae0e89a391cc69749d885620"
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "58e7a6baf66ee67c35ef7d9407647a2b70159ba0b41079440fa82e74ffd9d8a1"
+    },
+    {
+      "path": "public/commerce.js",
+      "sha256": "5c94e53ef6273537ed485e4f8229cc3cee0c5bbcb4f68c4df52a92b9a565203c"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/nexo-crm-connector.php",
+      "sha256": "fd6b3c5ea928225ba9674d061110159462751e5e8a7db814232772e924c37268"
+    }
+  ]
+}

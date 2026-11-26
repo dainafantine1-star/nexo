@@ -1,0 +1,1 @@
+CREATE TABLE import_batch_meta(batch_id TEXT PRIMARY KEY REFERENCES import_batches(id),previous_cursor TEXT NOT NULL,next_cursor TEXT NOT NULL,has_more INTEGER NOT NULL,connection_hash TEXT NOT NULL);

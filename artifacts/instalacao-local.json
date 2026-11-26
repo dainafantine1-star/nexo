@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "verified_at": "2026-11-26T04:16:22.121Z",
+  "status": "passed",
+  "url": "http://localhost:4317",
+  "previous_credentials_preserved": true,
+  "private_files_preserved": true,
+  "databases_preserved": true,
+  "workspace_count": 0,
+  "platform_migrations": 10,
+  "pre_migration_backup_verified": true,
+  "previous_runtime_preserved": true,
+  "deskcomm_original_preserved": true,
+  "external_accounts_used": false,
+  "notes": "Login anterior autenticado e sessão de verificação encerrada. Nenhum cliente de exemplo criado."
+}

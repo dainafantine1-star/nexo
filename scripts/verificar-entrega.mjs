@@ -1,0 +1,10 @@
+import {spawnSync}from'node:child_process';import{readdirSync,mkdirSync,writeFileSync}from'node:fs';import{join,resolve}from'node:path';
+const root=resolve('.'),started=new Date().toISOString(),node=process.execPath,php=process.env.NEXO_PHP_BIN||'php',checks=[];
+const run=(name,cmd,args)=>{console.log('\n'+name);const result=spawnSync(cmd,args,{cwd:root,encoding:'utf8',windowsHide:true,maxBuffer:32_000_000,timeout:600000});const output=(result.stdout||'')+(result.stderr||'');process.stdout.write(output);const check={name,status:result.status===0?'passed':'failed',exit_code:result.status,error:result.error?.message||null};checks.push(check);mkdirSync('artifacts',{recursive:true});writeFileSync('artifacts/verificacao-final.json',JSON.stringify({version:'0.2.0',started_at:started,checked_at:new Date().toISOString(),node:process.version,scope:'L: bancos temporários/adaptadores simulados; P: PHP com stubs. Nenhuma conta real ou sandbox autenticado.',status:checks.every(x=>x.status==='passed')?'passed':'failed',checks},null,2));if(result.status!==0)process.exit(result.status||1);return output;};
+run('Typecheck',node,['node_modules/typescript/bin/tsc','--noEmit']);
+const testOutput=run('Testes API/domínio',node,['--test','--test-concurrency=1',...readdirSync('tests').filter(f=>f.endsWith('.test.ts')).map(f=>'tests/'+f)]);
+run('Build e plugin instalável',node,['scripts/build.mjs']);
+for(const file of readdirSync('wordpress/nexo-crm-connector').filter(f=>f.endsWith('.php')))run('PHP lint '+file,php,['-l',join('wordpress/nexo-crm-connector',file)]);
+run('Contratos PHP core, loja, configuração e eventos',php,['tests/events-plugin-contract.php']);
+for(const name of['browser-test','wordpress-browser-test','evolution-browser-test','layout-browser-test'])run('Edge '+name,node,['scripts/'+name+'.mjs']);
+console.log('\nEntrega verificada. Relatório: artifacts/verificacao-final.json');

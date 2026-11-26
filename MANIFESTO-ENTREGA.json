@@ -1,0 +1,1287 @@
+{
+  "version": "0.2.0",
+  "created_at": "2026-11-26T19:51:28.3587548Z",
+  "scope": "Código NexoCRM, plugin, modelos, guias e evidências locais. Sem dados privados ou credenciais. Publicação GitHub.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 759,
+      "sha256": "384e6cc6eb308d4788052646ac9caabf80fc84c11077d9c05268b298709cca5d"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 263,
+      "sha256": "cab6dab5190b0c5b71182920d77fc22f91e12b4652e860dcf71222a3acb89b59"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2840,
+      "sha256": "de2c41066add8ee6c2ee4b62006f810bc68aec0919e900fd9892f15ece9551ea"
+    },
+    {
+      "path": "artifacts/01-login.png",
+      "bytes": 82977,
+      "sha256": "4f8720ef255853edd1fb17de6426fea72d306ee6b03dd4c20e2805f1e54f7d51"
+    },
+    {
+      "path": "artifacts/02-agencia.png",
+      "bytes": 159771,
+      "sha256": "5211cf1b8dcd3b9b65ee36412575d392efa894b7558250c05ac8ce350f51257f"
+    },
+    {
+      "path": "artifacts/03-dashboard.png",
+      "bytes": 140690,
+      "sha256": "7d3822f42b33408377b1835f9c1c9c9d5aae9da456f74cabf89ff527ef5672ba"
+    },
+    {
+      "path": "artifacts/04-funil.png",
+      "bytes": 101822,
+      "sha256": "c7561d2ed89c3d764e34fcbbb4d22bdb54f2374c60cab440ecb4fd05adb8258b"
+    },
+    {
+      "path": "artifacts/05-conhecimento-assistente.png",
+      "bytes": 126218,
+      "sha256": "70e9814bb624f4065467ec3c11aac2b850a76e4390df85354fef8edf91f533d8"
+    },
+    {
+      "path": "artifacts/06-loja.png",
+      "bytes": 92383,
+      "sha256": "e103322adf82b93959fa0dd1b029eeb37d2c5f2ce964bf19adc110031ec928b2"
+    },
+    {
+      "path": "artifacts/07-mobile.png",
+      "bytes": 57395,
+      "sha256": "2927d4de6d84e6ba28cd689b1b9380f002dc6174863e34a7d2e13b8c62b14efb"
+    },
+    {
+      "path": "artifacts/08-assistente-dados.png",
+      "bytes": 270575,
+      "sha256": "371bc3238b08e1cf64eef0594e8460084176f02815bb6bc4c82b175cbe00e7cb"
+    },
+    {
+      "path": "artifacts/09-acompanhamento.png",
+      "bytes": 103603,
+      "sha256": "3ea5c7d2c2f4eaf5e141eec109937e3b6d51b9ff7562ed4ddb85cdb52111fa1d"
+    },
+    {
+      "path": "artifacts/10-agenda-publica.png",
+      "bytes": 51557,
+      "sha256": "7831b49195df1754c131a03cb256ffd4d2c3df5aea55bd4cf542a4160508442a"
+    },
+    {
+      "path": "artifacts/browser-report.json",
+      "bytes": 914,
+      "sha256": "3af0d2af416934a06ab18d03402fccf9ff8206f9c936ecb17f83edbddc692d97"
+    },
+    {
+      "path": "artifacts/evolution/01-paginacao.png",
+      "bytes": 111665,
+      "sha256": "135944f0d1a401a97139df68a348e6739c4741fb45365bece0f9feca286c382a"
+    },
+    {
+      "path": "artifacts/evolution/02-ficha.png",
+      "bytes": 195454,
+      "sha256": "4a12072e7d4e627b953d4e7e1eef6be18f6f697cbdb801d217ec9349821d3071"
+    },
+    {
+      "path": "artifacts/evolution/03-mobile.png",
+      "bytes": 46085,
+      "sha256": "b80f919c7af9a9a409debfb5dfba8bd77bdcd1ce5064e480dce15bdbffc87928"
+    },
+    {
+      "path": "artifacts/evolution/04-plataforma.png",
+      "bytes": 234843,
+      "sha256": "b89595fe5244d3a2d94e067652a4a4a6c9a487aa604b419edc82fce0ba495aae"
+    },
+    {
+      "path": "artifacts/evolution/report.json",
+      "bytes": 981,
+      "sha256": "bf7ffc558b23ad1c22cb99a19589c49f0e2c66107bac2b94a3de2e4d84afccd5"
+    },
+    {
+      "path": "artifacts/instalacao-local.json",
+      "bytes": 552,
+      "sha256": "e9962d5d1523116042f92332ec87cefc1a5bcf4f560a6b5945e248aad953728a"
+    },
+    {
+      "path": "artifacts/inventario-origem.json",
+      "bytes": 1296,
+      "sha256": "57d36de3413f6bca94c10fbeca2df836c506a03ddb5fe80d50b5f967440bc902"
+    },
+    {
+      "path": "artifacts/layouts/ferramentas-desktop.png",
+      "bytes": 1227207,
+      "sha256": "16d6846751f58f64c2b10e8d9ea01ae9cfd3b26d1c5a185f6331dbd63832d658"
+    },
+    {
+      "path": "artifacts/layouts/ferramentas-mobile.png",
+      "bytes": 432770,
+      "sha256": "e904846595a5d84de25097b213e0c85a6582be5579c39ed21b8d8f10b8e2db68"
+    },
+    {
+      "path": "artifacts/layouts/galeria.png",
+      "bytes": 330991,
+      "sha256": "5e15d3a2167dd8cdb7cebe491252d2079fbcd86bf7e70f49ef7227451d48d833"
+    },
+    {
+      "path": "artifacts/layouts/galeria-mobile.png",
+      "bytes": 429115,
+      "sha256": "41b438d0481bb0993c1f4aa7b51c8e51c820a235918b06c8a1b4e1999f0126c3"
+    },
+    {
+      "path": "artifacts/layouts/hospitalar-desktop.png",
+      "bytes": 928373,
+      "sha256": "acdc24371f8a602e5081e4ae3cba0667fa55d1ecb1bf466bbabae9a9ca827ef8"
+    },
+    {
+      "path": "artifacts/layouts/hospitalar-mobile.png",
+      "bytes": 385874,
+      "sha256": "b66031fe9714ecaa6ea26260d3f657fd88b61d52be1d2a50b842406639b5aa90"
+    },
+    {
+      "path": "artifacts/layouts/moda-desktop.png",
+      "bytes": 940663,
+      "sha256": "b623d04553eb25c55c63786ee10d32347c2b98a85e314d8647063c22725e91fc"
+    },
+    {
+      "path": "artifacts/layouts/moda-mobile.png",
+      "bytes": 374330,
+      "sha256": "dc271a66e86af00e326c08bc33c89567793009efcbe14677069605f264fa6233"
+    },
+    {
+      "path": "artifacts/layouts/report.json",
+      "bytes": 741,
+      "sha256": "5fefe5d138591b9c13feb0761c8189db25c73a5196e251d2e455e21d8954b51c"
+    },
+    {
+      "path": "artifacts/verificacao-final.json",
+      "bytes": 1803,
+      "sha256": "f19e9c52d714143fea22d259448258cf25d7e61b873e3229041d9e90e4695a1f"
+    },
+    {
+      "path": "artifacts/wordpress/01-wordpress-conectado.png",
+      "bytes": 141481,
+      "sha256": "0778a3b794d05604b98582f0796e47cd07cdd5c9a121d796411cde8b2b4bc085"
+    },
+    {
+      "path": "artifacts/wordpress/02-catalogo.png",
+      "bytes": 99456,
+      "sha256": "ddb7ce5b5414645bdbaec23cde34eb11226ab1efa1af1d0d126353b136dc7f89"
+    },
+    {
+      "path": "artifacts/wordpress/03-pedidos.png",
+      "bytes": 99158,
+      "sha256": "6433159fd32b69457cb56c8b56f5578031f8c8f27299442407d3f9e210ccc27c"
+    },
+    {
+      "path": "artifacts/wordpress/04-relatorios.png",
+      "bytes": 120747,
+      "sha256": "612afbfd6cef8a107453d4264d0b5c6a79ad532cabb11a00561ffcec7432ac5d"
+    },
+    {
+      "path": "artifacts/wordpress/05-mobile.png",
+      "bytes": 78695,
+      "sha256": "e9f90a349283a494060264984f077fe11153dc42db4aef58dff6187016d6fe0d"
+    },
+    {
+      "path": "artifacts/wordpress/report.json",
+      "bytes": 738,
+      "sha256": "1cb60e8eb99004755c0002561b66fa36b82da0b30d839510e1e9afee59c60595"
+    },
+    {
+      "path": "CRIAR-BACKUP.cmd",
+      "bytes": 90,
+      "sha256": "95dc1ecc095c871a993a69daa89a291ba9661d06771bbbe0bf698d8b840a0938"
+    },
+    {
+      "path": "db/platform/001_init.sql",
+      "bytes": 1846,
+      "sha256": "350382ae2ed873ccf6ebf57b3d0055871c7ad4c4bde134d14ab0fc240d3494ef"
+    },
+    {
+      "path": "db/platform/002_original_binding.sql",
+      "bytes": 184,
+      "sha256": "2692a4609d9d4321f9bf53ffe0828b5685cc16358be2379ad02639de68b9f5fa"
+    },
+    {
+      "path": "db/platform/003_wordpress_binding.sql",
+      "bytes": 176,
+      "sha256": "2f0d38b1515f2b0c6ac9da4245194879af8d13bad01e181bd152bd91b6ac4233"
+    },
+    {
+      "path": "db/platform/004_access_control.sql",
+      "bytes": 160,
+      "sha256": "0b441454fc22dc66c421b346a19d798ed7cecf1e37ba33da21bb2ed7d0eda4de"
+    },
+    {
+      "path": "db/platform/005_oauth_versions.sql",
+      "bytes": 134,
+      "sha256": "01b5e907eacf84bc2fd627025cb9f7fe0a9a8d918abdee5cb69c4fcf4059178a"
+    },
+    {
+      "path": "db/platform/006_platform_owner.sql",
+      "bytes": 2428,
+      "sha256": "8412a89a547c275400353a8c6defd18a84012275d75b06b153b0ec5535095aae"
+    },
+    {
+      "path": "db/platform/007_billing.sql",
+      "bytes": 1149,
+      "sha256": "e3c5f33deeeaa7294cc1e0c27bff83f6201bb1113cde0f713c551376d1473016"
+    },
+    {
+      "path": "db/platform/008_whatsapp_bindings.sql",
+      "bytes": 174,
+      "sha256": "d7adcc819679bef5d9c3ee2476046460dd6abcae0bde5935bb15ba3d1b414ab6"
+    },
+    {
+      "path": "db/platform/009_agency_members.sql",
+      "bytes": 206,
+      "sha256": "4bcc573e68589cf9463252d53b6189048c06f9088d4cfd44579ce73d073a55d2"
+    },
+    {
+      "path": "db/platform/010_subscription_periods.sql",
+      "bytes": 164,
+      "sha256": "b472a85f21192909b3d6278381842e066c4872411db3275ff979e18f5f097495"
+    },
+    {
+      "path": "db/tenant/001_init.sql",
+      "bytes": 1597,
+      "sha256": "54f84f15d80c024ced4a6a9a2cd5151c658f7987d72af101beb5ec46e9d4e00d"
+    },
+    {
+      "path": "db/tenant/002_idempotency.sql",
+      "bytes": 143,
+      "sha256": "889a6b45d7a6afcafb592073a31880a7a874a0dcc4b65f3320b65144a85de2fa"
+    },
+    {
+      "path": "db/tenant/003_operations.sql",
+      "bytes": 990,
+      "sha256": "ddc4aed946dfa412923c99db1da2150ccc79e49b74dd3a2c90c6385a0a5114d2"
+    },
+    {
+      "path": "db/tenant/004_bookings.sql",
+      "bytes": 168,
+      "sha256": "f960cb607b768a597ab5cd594554341e9c196a26a89076b592f20488d652be22"
+    },
+    {
+      "path": "db/tenant/005_original_import.sql",
+      "bytes": 380,
+      "sha256": "86818e1544ccc92dba581b22fcdd1337d3a2ac0305ae871d49e8a14f7b4e8b78"
+    },
+    {
+      "path": "db/tenant/006_wordpress.sql",
+      "bytes": 443,
+      "sha256": "6c5180d4a39bc2efe4a6f6f078e886e32e22aee11df0dbd36efb4e73e6a1b169"
+    },
+    {
+      "path": "db/tenant/007_commerce_events.sql",
+      "bytes": 83,
+      "sha256": "daf61443dc9a64123c1ca6e754baa2b52da211a1486e7defb03ed5958dbcd091"
+    },
+    {
+      "path": "db/tenant/008_commercial_identity.sql",
+      "bytes": 1559,
+      "sha256": "b2882353aa18ec0b62bf9ec1cb824b5b8c1f7c16ce192a3649f46dcba72bbe17"
+    },
+    {
+      "path": "db/tenant/009_communications.sql",
+      "bytes": 1298,
+      "sha256": "b24ddba53194f27131668e21466bf3031ac470ab52a9dc2ce1d7e80739295f73"
+    },
+    {
+      "path": "db/tenant/010_journeys.sql",
+      "bytes": 1489,
+      "sha256": "2f07ea21bbcfa0b544252ff89e75ed80fbc4cf84214f08151d9423ae220e4bf0"
+    },
+    {
+      "path": "db/tenant/011_import_cursor.sql",
+      "bytes": 201,
+      "sha256": "8ff8444e80847b85cad298b185b99714c86ca39f4ac8176ac10d81aa636a0c1e"
+    },
+    {
+      "path": "db/tenant/012_commerce_operations.sql",
+      "bytes": 134,
+      "sha256": "41c8dd195a999fe1fe623fdb6ab5a4c817687641625154b9ead32b1b33831cbf"
+    },
+    {
+      "path": "db/tenant/013_crm_review.sql",
+      "bytes": 252,
+      "sha256": "95218990a0ff0fb9df34000a428952bbf622331da1328efe2804164a53f788a5"
+    },
+    {
+      "path": "db/tenant/014_commerce_intents.sql",
+      "bytes": 149,
+      "sha256": "fadf4cffdefe20210310e4f9e9c64e69a2f4bf64f7dc01941df56f46340a2e89"
+    },
+    {
+      "path": "db/tenant/015_catalog_import.sql",
+      "bytes": 422,
+      "sha256": "df37cba326ccaea41a774f25aea1114328b9cf4ae6f30f2f48cf2f3917fdd091"
+    },
+    {
+      "path": "db/tenant/016_ai_accounting.sql",
+      "bytes": 675,
+      "sha256": "17d7c8daaced3830a507040cc21b56f5066f84d4b568e1484cfec48590195d99"
+    },
+    {
+      "path": "db/tenant/017_ai_fingerprint.sql",
+      "bytes": 149,
+      "sha256": "ad52514cd4489b5c05f97694d9e7b79ea65609e2c79e2fc0f5ee2f037ed49013"
+    },
+    {
+      "path": "db/tenant/018_listing_indexes.sql",
+      "bytes": 394,
+      "sha256": "2c0c7e577981b5f7dfd8e64dfffc58adf6234d19ae32ce04078959e894a316a6"
+    },
+    {
+      "path": "db/tenant/019_identified_carts.sql",
+      "bytes": 317,
+      "sha256": "aa6885bf126ba2912606894025e86955fddfd202869ec50b188949c73a98f732"
+    },
+    {
+      "path": "db/tenant/020_operation_context.sql",
+      "bytes": 208,
+      "sha256": "3e2b14820d26699136725b87ff08dee4e097c710476a992e76c17deae8ec7bef"
+    },
+    {
+      "path": "db/tenant/021_attribution.sql",
+      "bytes": 337,
+      "sha256": "4ccbbe29e20439944fb09cf5b94ef4cbc79d789544dfaedeb4d85c3dd60a00ba"
+    },
+    {
+      "path": "db/tenant/022_status_lookup.sql",
+      "bytes": 93,
+      "sha256": "b84f3ab3d91d56459beb451aa779028f569b42ef9416bbed59a088fca021e883"
+    },
+    {
+      "path": "db/tenant/023_ai_cost_source.sql",
+      "bytes": 77,
+      "sha256": "70240e67afd982ed4183e5c9f2a77c28e216511b1cf847c313f7e3bef8b539d8"
+    },
+    {
+      "path": "db/tenant/024_deal_automation_revision.sql",
+      "bytes": 61,
+      "sha256": "29135930eb6607254d52e06aae7bc549d1523ed0a7937616c8fcd5208bbfb69b"
+    },
+    {
+      "path": "deploy/Caddyfile",
+      "bytes": 142,
+      "sha256": "3d1da1b440f74eb3bca70349fb4e6ef25aa2cba30f86a2687338ac90e7e794ff"
+    },
+    {
+      "path": "deploy/environment.example",
+      "bytes": 211,
+      "sha256": "2abc2e2ed0feaf2294d20d64b46d5ec2cb0f87c91f655fbe0552b10df3e9a7f4"
+    },
+    {
+      "path": "deploy/nexocrm.service",
+      "bytes": 526,
+      "sha256": "a56e4df453b9c457c11caba2a85f24fca972f6250b172f61ab15ea5b14326a37"
+    },
+    {
+      "path": "dist/public/ai-controls.js",
+      "bytes": 3705,
+      "sha256": "2d8ef9660c5aede2dcd7db9b20e65a5405a4ec0663e01fdfd279be433eab641c"
+    },
+    {
+      "path": "dist/public/app.js",
+      "bytes": 92847,
+      "sha256": "6106f204debe991b4f0bf60b96f42df7a5695a58bd68e61e382905beb586df97"
+    },
+    {
+      "path": "dist/public/attribution.js",
+      "bytes": 2555,
+      "sha256": "9aa37d342244e10c0f82dbea6ef45b36abe17633e6da2806748ead38117cc3e6"
+    },
+    {
+      "path": "dist/public/booking.js",
+      "bytes": 4961,
+      "sha256": "2f6d168cebb45869e797fee465a3306fdd59f75a6efe552bc6d559b2c3160ca3"
+    },
+    {
+      "path": "dist/public/commerce.js",
+      "bytes": 28556,
+      "sha256": "f55e7a4493fb809f27d97504b70f5721c3462214a274f5956f7c1a1e76392cab"
+    },
+    {
+      "path": "dist/public/commerce-operations.js",
+      "bytes": 5739,
+      "sha256": "429d21ce657505621f9e90a8baa57c19f59d25ec2b282588ff4362609675b283"
+    },
+    {
+      "path": "dist/public/commerce-tools.js",
+      "bytes": 11373,
+      "sha256": "bfad6ffb45629e901d7a3ceadf50b13f3c6afc6ea5e27b96c84e88486b4740bf"
+    },
+    {
+      "path": "dist/public/communications.js",
+      "bytes": 17663,
+      "sha256": "1e91e2f7e95431bb972b60c28564297945fbed9e0b9fc71c7a7711fc50787639"
+    },
+    {
+      "path": "dist/public/content.js",
+      "bytes": 6203,
+      "sha256": "29ed8e228742d6e62b46db567519cb4295dc412983c906bfb20dffda56f7eaac"
+    },
+    {
+      "path": "dist/public/crm-profile.js",
+      "bytes": 3165,
+      "sha256": "f282b01a5f042e6bd34ae35e08c2c871ce0cab7aa75ce8be9a985336b39bc71a"
+    },
+    {
+      "path": "dist/public/duplicate-review.js",
+      "bytes": 3878,
+      "sha256": "81f2bf2fbef1aa0acc8669ca13df99deb16708a99f903f510a71be97f8b8d851"
+    },
+    {
+      "path": "dist/public/index.html",
+      "bytes": 719,
+      "sha256": "211994891150ac850d8fdc833df31a4145a4571ef3c0f78f97592d7c6fe5663a"
+    },
+    {
+      "path": "dist/public/layout-assets/CREDITOS.txt",
+      "bytes": 445,
+      "sha256": "b89c6d9d918301035ff89ba2752e4d8267adc713803d845430105879c644df19"
+    },
+    {
+      "path": "dist/public/layout-assets/ferramentas.jpg",
+      "bytes": 354480,
+      "sha256": "260314adff932a29be7223c60b120fd504070bffe2d874fd969fad94abfa10da"
+    },
+    {
+      "path": "dist/public/layout-assets/ferramentas-drill.svg",
+      "bytes": 917,
+      "sha256": "f720834697608dd0607ace32838e132991635c9a8d58477ed91a0e24980eaa99"
+    },
+    {
+      "path": "dist/public/layout-assets/ferramentas-hammer.svg",
+      "bytes": 858,
+      "sha256": "fbc46adce421ea8e608e05b66de27489731f1551c8f2b64775ed001e661fc6ec"
+    },
+    {
+      "path": "dist/public/layout-assets/ferramentas-preview.png",
+      "bytes": 1227811,
+      "sha256": "d80fbc90b37de6ee78ddccddd00e025449ece5a08abd6218a4b4b6942d1ebde7"
+    },
+    {
+      "path": "dist/public/layout-assets/ferramentas-toolbox.svg",
+      "bytes": 902,
+      "sha256": "b9904d49454784d8c4915ec86189c8b65d53beee53a6f56d4be5eebd927ce1f7"
+    },
+    {
+      "path": "dist/public/layout-assets/hospitalar.jpg",
+      "bytes": 138532,
+      "sha256": "bfb59e272fdca8cebf10d7d29e06f3c24539104b45626fc6f5dc56afec5e4afb"
+    },
+    {
+      "path": "dist/public/layout-assets/hospitalar-bed.svg",
+      "bytes": 831,
+      "sha256": "6d625ba3a475a31d8b3e8f2fba4ddf377821ece0a759651b95f37c840a752978"
+    },
+    {
+      "path": "dist/public/layout-assets/hospitalar-monitor.svg",
+      "bytes": 1038,
+      "sha256": "8b1525390923bec491b599b3413b9e3be1534fa161f81552e9e5bfe640c4882a"
+    },
+    {
+      "path": "dist/public/layout-assets/hospitalar-preview.png",
+      "bytes": 928373,
+      "sha256": "acdc24371f8a602e5081e4ae3cba0667fa55d1ecb1bf466bbabae9a9ca827ef8"
+    },
+    {
+      "path": "dist/public/layout-assets/hospitalar-wheelchair.svg",
+      "bytes": 980,
+      "sha256": "8450b2814123c94e3abc62272962f2d6982daf9254bcb7d1609605801958ce45"
+    },
+    {
+      "path": "dist/public/layout-assets/moda.jpg",
+      "bytes": 156517,
+      "sha256": "fa021089b54552f9706b17f8afc0a2faec5a3e398950e82ca6b2b44e321d3902"
+    },
+    {
+      "path": "dist/public/layout-assets/moda-bag.svg",
+      "bytes": 821,
+      "sha256": "f5a71295de18c02431192f8b8f12d7709cbe49560c675e4465665b6796a6442e"
+    },
+    {
+      "path": "dist/public/layout-assets/moda-dress.svg",
+      "bytes": 788,
+      "sha256": "3c2bf77acb7ae29420bfeee8a163d24432e202ad3c1bcf9604bbfbebda6ab99a"
+    },
+    {
+      "path": "dist/public/layout-assets/moda-preview.png",
+      "bytes": 940663,
+      "sha256": "b623d04553eb25c55c63786ee10d32347c2b98a85e314d8647063c22725e91fc"
+    },
+    {
+      "path": "dist/public/layout-assets/moda-shirt.svg",
+      "bytes": 748,
+      "sha256": "96ce20932b6b9088ca9126968d1ff79b2ddce58ec843d4cfd2e9ade10f15f119"
+    },
+    {
+      "path": "dist/public/layout-gallery.css",
+      "bytes": 4308,
+      "sha256": "c40c251468405670cf565ebb2b44e6b5aac3e5bdeb89e352e5ed48dd047a6aa3"
+    },
+    {
+      "path": "dist/public/layout-models.js",
+      "bytes": 3629,
+      "sha256": "8b96733e112a6268b6857beef25c65c9390eeb7f57e1eef24238ce2b367912a6"
+    },
+    {
+      "path": "dist/public/layout-preview.css",
+      "bytes": 9593,
+      "sha256": "224171ae9e366f9be666ce171b0769e00390cacb8f20aac928b2ce9f0a36c5da"
+    },
+    {
+      "path": "dist/public/layout-preview.js",
+      "bytes": 9561,
+      "sha256": "41aa2e9914b9db53e4e5d303c8ff049496005b5d10c64033c0bc00197f92f8fd"
+    },
+    {
+      "path": "dist/public/listings.js",
+      "bytes": 2381,
+      "sha256": "9a259400f166fd60269cb85de1a63dbe38f76c32825e4f67fc555f9d6194d9f5"
+    },
+    {
+      "path": "dist/public/mark.svg",
+      "bytes": 189,
+      "sha256": "39317495ac9202874446b0f090c50344602ef83ccf809187611c661a3a3473d9"
+    },
+    {
+      "path": "dist/public/modelos-loja.html",
+      "bytes": 508,
+      "sha256": "a63abcff13e22687e62b6f56abb9890b348eafad2ebea9040bf5ff2339381708"
+    },
+    {
+      "path": "dist/public/platform.css",
+      "bytes": 1143,
+      "sha256": "1149774dde2338bfe9bc1f2963969a5e822cce39faabc06a25a963b42a694d4b"
+    },
+    {
+      "path": "dist/public/platform.html",
+      "bytes": 467,
+      "sha256": "f046c5cdba110bcdd03a6078690cbcfe3779a38f5ba9cd0008ae0ac4adfdf2eb"
+    },
+    {
+      "path": "dist/public/platform.js",
+      "bytes": 12402,
+      "sha256": "d76044fb88e5ca61347cc9e1d4b86a768f674e78795034c283ae48e43ebd56f1"
+    },
+    {
+      "path": "dist/public/recovery.html",
+      "bytes": 816,
+      "sha256": "00356e2447f25f95489ef9b88ffac6fa9c278f1f8a09f577bda3ad94676d169f"
+    },
+    {
+      "path": "dist/public/recovery.js",
+      "bytes": 750,
+      "sha256": "513822772a88c64ea71c5dc629463e579c482c9d769cab24911b14d42ca059ff"
+    },
+    {
+      "path": "dist/public/service-billing.js",
+      "bytes": 3722,
+      "sha256": "473b6c639bb4a078603803fd3db6d0d1abe6cf6e33a04ae500e6cf0a1d84e36b"
+    },
+    {
+      "path": "dist/public/store-configuration.js",
+      "bytes": 5392,
+      "sha256": "f62ea54eb7ca769df6503c474d299ad7b535e5e24b29d853adc1ef1b6c81bdd9"
+    },
+    {
+      "path": "dist/public/store-design.js",
+      "bytes": 13511,
+      "sha256": "a84d523e5f399acd3f32ac531e4504af40a7e976c2ef6bc01d2e00b8e8cebfd9"
+    },
+    {
+      "path": "dist/public/styles.css",
+      "bytes": 36659,
+      "sha256": "0825593f142d1a97ade08e5182d422aba7af1a38b0870e8e4d2d53cc3fed364e"
+    },
+    {
+      "path": "docs/ARQUITETURA.md",
+      "bytes": 6580,
+      "sha256": "a833ca825004ce30884d57b136c940331f5ba44c20149084e6fcd1206210c175"
+    },
+    {
+      "path": "docs/CONTRATOS-PROVEDORES.md",
+      "bytes": 3044,
+      "sha256": "dc171bf70363c616e846707c5377d700c88d059883c858a2d09ff292e430b9f6"
+    },
+    {
+      "path": "docs/CRM-ORIGINAL.md",
+      "bytes": 1129,
+      "sha256": "075811411115e4a0b445e7fded180fc73793ce13310f6cb57b18e343353c2400"
+    },
+    {
+      "path": "docs/EVOLUCAO-LOCAL.md",
+      "bytes": 611,
+      "sha256": "a5527bca2558beb9b0095fa52568391af4be38a59cd02c61490f686c434eaf78"
+    },
+    {
+      "path": "docs/HOMOLOGACAO.md",
+      "bytes": 5759,
+      "sha256": "c1213a825efed29ba6e89e578ac508d5339d01274ef5e3dd8e5f4ce9b9b397f9"
+    },
+    {
+      "path": "docs/INTEGRACOES.md",
+      "bytes": 12523,
+      "sha256": "052414183245bf4f7d7d9125f74bb92a70009c8bcc3e650f7aedbd3f131b938c"
+    },
+    {
+      "path": "docs/MODELOS-DE-LOJA.md",
+      "bytes": 1733,
+      "sha256": "4c83f01e36a2e8d75e747d59361af5ae4c02d232ae055f34a2348702c359059d"
+    },
+    {
+      "path": "docs/OPERACAO.md",
+      "bytes": 10156,
+      "sha256": "46e24694e7945894cba43f72562ebd4ca8fb73e3b45f2705395366c868e681ff"
+    },
+    {
+      "path": "docs/VERIFICACAO.md",
+      "bytes": 1755,
+      "sha256": "e4e3fd60801f752c582a50a13bf38daad20abe2cb81c7d681f69699406465782"
+    },
+    {
+      "path": "downloads/nexo-crm-connector.zip",
+      "bytes": 18443,
+      "sha256": "dc3d20e284ec80d2eeb3d77bb0354ba4b8e2fddf8c9164516c83a53acf1f97d2"
+    },
+    {
+      "path": "INICIAR-NEXOCRM.cmd",
+      "bytes": 130,
+      "sha256": "8fac9f596e9159be25afc4d3d1a7a39da9d61d42ce94ff15b213eec30136dd8c"
+    },
+    {
+      "path": "MATRIZ-ACEITE.md",
+      "bytes": 7113,
+      "sha256": "3b117693166eff24b8c99da2e8fc2aba9003bc9630f9f5724d2cb58efd56bb64"
+    },
+    {
+      "path": "package.json",
+      "bytes": 878,
+      "sha256": "0246c7b1c0d59391eaf9a8467307faf05fe4cd7af2c05347de4a9321dc5b0b6d"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2956,
+      "sha256": "9454a5c93dd1025b63b19afff8f79b95450a5d6d4cd4d56be03363c03c460ec3"
+    },
+    {
+      "path": "PARAR-NEXOCRM.cmd",
+      "bytes": 114,
+      "sha256": "832d9f86193bcf1d3b05a355ef2caa1dd0c53df1216d37239d25f704a50287e1"
+    },
+    {
+      "path": "PLANO-EXECUCAO.md",
+      "bytes": 5138,
+      "sha256": "7ada100c39c6bc6c6ace210091e00cc392aa316bcfe1b47f098e8ad14a6559ec"
+    },
+    {
+      "path": "public/ai-controls.js",
+      "bytes": 3705,
+      "sha256": "2d8ef9660c5aede2dcd7db9b20e65a5405a4ec0663e01fdfd279be433eab641c"
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 92847,
+      "sha256": "6106f204debe991b4f0bf60b96f42df7a5695a58bd68e61e382905beb586df97"
+    },
+    {
+      "path": "public/attribution.js",
+      "bytes": 2555,
+      "sha256": "9aa37d342244e10c0f82dbea6ef45b36abe17633e6da2806748ead38117cc3e6"
+    },
+    {
+      "path": "public/booking.js",
+      "bytes": 4961,
+      "sha256": "2f6d168cebb45869e797fee465a3306fdd59f75a6efe552bc6d559b2c3160ca3"
+    },
+    {
+      "path": "public/commerce.js",
+      "bytes": 28556,
+      "sha256": "f55e7a4493fb809f27d97504b70f5721c3462214a274f5956f7c1a1e76392cab"
+    },
+    {
+      "path": "public/commerce-operations.js",
+      "bytes": 5739,
+      "sha256": "429d21ce657505621f9e90a8baa57c19f59d25ec2b282588ff4362609675b283"
+    },
+    {
+      "path": "public/commerce-tools.js",
+      "bytes": 11373,
+      "sha256": "bfad6ffb45629e901d7a3ceadf50b13f3c6afc6ea5e27b96c84e88486b4740bf"
+    },
+    {
+      "path": "public/communications.js",
+      "bytes": 17663,
+      "sha256": "1e91e2f7e95431bb972b60c28564297945fbed9e0b9fc71c7a7711fc50787639"
+    },
+    {
+      "path": "public/content.js",
+      "bytes": 6203,
+      "sha256": "29ed8e228742d6e62b46db567519cb4295dc412983c906bfb20dffda56f7eaac"
+    },
+    {
+      "path": "public/crm-profile.js",
+      "bytes": 3165,
+      "sha256": "f282b01a5f042e6bd34ae35e08c2c871ce0cab7aa75ce8be9a985336b39bc71a"
+    },
+    {
+      "path": "public/duplicate-review.js",
+      "bytes": 3878,
+      "sha256": "81f2bf2fbef1aa0acc8669ca13df99deb16708a99f903f510a71be97f8b8d851"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 719,
+      "sha256": "211994891150ac850d8fdc833df31a4145a4571ef3c0f78f97592d7c6fe5663a"
+    },
+    {
+      "path": "public/layout-assets/CREDITOS.txt",
+      "bytes": 445,
+      "sha256": "b89c6d9d918301035ff89ba2752e4d8267adc713803d845430105879c644df19"
+    },
+    {
+      "path": "public/layout-assets/ferramentas.jpg",
+      "bytes": 354480,
+      "sha256": "260314adff932a29be7223c60b120fd504070bffe2d874fd969fad94abfa10da"
+    },
+    {
+      "path": "public/layout-assets/ferramentas-drill.svg",
+      "bytes": 917,
+      "sha256": "f720834697608dd0607ace32838e132991635c9a8d58477ed91a0e24980eaa99"
+    },
+    {
+      "path": "public/layout-assets/ferramentas-hammer.svg",
+      "bytes": 858,
+      "sha256": "fbc46adce421ea8e608e05b66de27489731f1551c8f2b64775ed001e661fc6ec"
+    },
+    {
+      "path": "public/layout-assets/ferramentas-preview.png",
+      "bytes": 1227811,
+      "sha256": "d80fbc90b37de6ee78ddccddd00e025449ece5a08abd6218a4b4b6942d1ebde7"
+    },
+    {
+      "path": "public/layout-assets/ferramentas-toolbox.svg",
+      "bytes": 902,
+      "sha256": "b9904d49454784d8c4915ec86189c8b65d53beee53a6f56d4be5eebd927ce1f7"
+    },
+    {
+      "path": "public/layout-assets/hospitalar.jpg",
+      "bytes": 138532,
+      "sha256": "bfb59e272fdca8cebf10d7d29e06f3c24539104b45626fc6f5dc56afec5e4afb"
+    },
+    {
+      "path": "public/layout-assets/hospitalar-bed.svg",
+      "bytes": 831,
+      "sha256": "6d625ba3a475a31d8b3e8f2fba4ddf377821ece0a759651b95f37c840a752978"
+    },
+    {
+      "path": "public/layout-assets/hospitalar-monitor.svg",
+      "bytes": 1038,
+      "sha256": "8b1525390923bec491b599b3413b9e3be1534fa161f81552e9e5bfe640c4882a"
+    },
+    {
+      "path": "public/layout-assets/hospitalar-preview.png",
+      "bytes": 931114,
+      "sha256": "cef1c4286d4982c6c13eb15229048dac57aa9f58c252171f73a731c2f28f3dc8"
+    },
+    {
+      "path": "public/layout-assets/hospitalar-wheelchair.svg",
+      "bytes": 980,
+      "sha256": "8450b2814123c94e3abc62272962f2d6982daf9254bcb7d1609605801958ce45"
+    },
+    {
+      "path": "public/layout-assets/moda.jpg",
+      "bytes": 156517,
+      "sha256": "fa021089b54552f9706b17f8afc0a2faec5a3e398950e82ca6b2b44e321d3902"
+    },
+    {
+      "path": "public/layout-assets/moda-bag.svg",
+      "bytes": 821,
+      "sha256": "f5a71295de18c02431192f8b8f12d7709cbe49560c675e4465665b6796a6442e"
+    },
+    {
+      "path": "public/layout-assets/moda-dress.svg",
+      "bytes": 788,
+      "sha256": "3c2bf77acb7ae29420bfeee8a163d24432e202ad3c1bcf9604bbfbebda6ab99a"
+    },
+    {
+      "path": "public/layout-assets/moda-preview.png",
+      "bytes": 940663,
+      "sha256": "b623d04553eb25c55c63786ee10d32347c2b98a85e314d8647063c22725e91fc"
+    },
+    {
+      "path": "public/layout-assets/moda-shirt.svg",
+      "bytes": 748,
+      "sha256": "96ce20932b6b9088ca9126968d1ff79b2ddce58ec843d4cfd2e9ade10f15f119"
+    },
+    {
+      "path": "public/layout-gallery.css",
+      "bytes": 4308,
+      "sha256": "c40c251468405670cf565ebb2b44e6b5aac3e5bdeb89e352e5ed48dd047a6aa3"
+    },
+    {
+      "path": "public/layout-models.js",
+      "bytes": 3629,
+      "sha256": "8b96733e112a6268b6857beef25c65c9390eeb7f57e1eef24238ce2b367912a6"
+    },
+    {
+      "path": "public/layout-preview.css",
+      "bytes": 9593,
+      "sha256": "224171ae9e366f9be666ce171b0769e00390cacb8f20aac928b2ce9f0a36c5da"
+    },
+    {
+      "path": "public/layout-preview.js",
+      "bytes": 9561,
+      "sha256": "41aa2e9914b9db53e4e5d303c8ff049496005b5d10c64033c0bc00197f92f8fd"
+    },
+    {
+      "path": "public/listings.js",
+      "bytes": 2381,
+      "sha256": "9a259400f166fd60269cb85de1a63dbe38f76c32825e4f67fc555f9d6194d9f5"
+    },
+    {
+      "path": "public/mark.svg",
+      "bytes": 189,
+      "sha256": "39317495ac9202874446b0f090c50344602ef83ccf809187611c661a3a3473d9"
+    },
+    {
+      "path": "public/modelos-loja.html",
+      "bytes": 508,
+      "sha256": "a63abcff13e22687e62b6f56abb9890b348eafad2ebea9040bf5ff2339381708"
+    },
+    {
+      "path": "public/platform.css",
+      "bytes": 1143,
+      "sha256": "1149774dde2338bfe9bc1f2963969a5e822cce39faabc06a25a963b42a694d4b"
+    },
+    {
+      "path": "public/platform.html",
+      "bytes": 467,
+      "sha256": "f046c5cdba110bcdd03a6078690cbcfe3779a38f5ba9cd0008ae0ac4adfdf2eb"
+    },
+    {
+      "path": "public/platform.js",
+      "bytes": 12402,
+      "sha256": "d76044fb88e5ca61347cc9e1d4b86a768f674e78795034c283ae48e43ebd56f1"
+    },
+    {
+      "path": "public/recovery.html",
+      "bytes": 816,
+      "sha256": "00356e2447f25f95489ef9b88ffac6fa9c278f1f8a09f577bda3ad94676d169f"
+    },
+    {
+      "path": "public/recovery.js",
+      "bytes": 750,
+      "sha256": "513822772a88c64ea71c5dc629463e579c482c9d769cab24911b14d42ca059ff"
+    },
+    {
+      "path": "public/service-billing.js",
+      "bytes": 3722,
+      "sha256": "473b6c639bb4a078603803fd3db6d0d1abe6cf6e33a04ae500e6cf0a1d84e36b"
+    },
+    {
+      "path": "public/store-configuration.js",
+      "bytes": 5392,
+      "sha256": "f62ea54eb7ca769df6503c474d299ad7b535e5e24b29d853adc1ef1b6c81bdd9"
+    },
+    {
+      "path": "public/store-design.js",
+      "bytes": 13511,
+      "sha256": "a84d523e5f399acd3f32ac531e4504af40a7e976c2ef6bc01d2e00b8e8cebfd9"
+    },
+    {
+      "path": "public/styles.css",
+      "bytes": 36659,
+      "sha256": "0825593f142d1a97ade08e5182d422aba7af1a38b0870e8e4d2d53cc3fed364e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5011,
+      "sha256": "70012a7b38c12237601d6744b759d7ff9a2226dbd49304be23e268ec802614c9"
+    },
+    {
+      "path": "scripts/backup.ts",
+      "bytes": 2092,
+      "sha256": "cd49cd1001f27cb0d51845d4abb4ad1bd35ddd8fa3aba26cc4284471a11d0319"
+    },
+    {
+      "path": "scripts/browser-test.mjs",
+      "bytes": 13554,
+      "sha256": "978cb627e453358235e7b8df8345c7e37284289e296170c93047e0d0cb96b64f"
+    },
+    {
+      "path": "scripts/build.mjs",
+      "bytes": 978,
+      "sha256": "b65f5708e0c8346553a45e489ba4fef3ce3c1876a868ea897b8e82d272f32f0d"
+    },
+    {
+      "path": "scripts/build-plugin.ps1",
+      "bytes": 1716,
+      "sha256": "d622d3ef6faa76d3454e8692df0edef4b4a1abb759355cd2760b2858c9a88af9"
+    },
+    {
+      "path": "scripts/evolution-browser-test.mjs",
+      "bytes": 12775,
+      "sha256": "ade60b96709c934e4fb696642f2ad267647eb1002ba33b33db08009aafe22c80"
+    },
+    {
+      "path": "scripts/iniciar.ps1",
+      "bytes": 2633,
+      "sha256": "60e86eb7ad6f2f9ad43c18b179017fc6cfb1c1cd28a0dd20a1dfbd7f07a61abd"
+    },
+    {
+      "path": "scripts/initialize.mjs",
+      "bytes": 472,
+      "sha256": "f7078eb6cd01b58198ebdd2cc469b8bf654896c429e4f0f41804cbb4d39e471c"
+    },
+    {
+      "path": "scripts/layout-browser-test.mjs",
+      "bytes": 7883,
+      "sha256": "1d70b81a67533b9b575b2317e0818648ec831c6fc00a9a3b1e88e5d15c73d703"
+    },
+    {
+      "path": "scripts/package-delivery.ps1",
+      "bytes": 5931,
+      "sha256": "9f12d1402c7f800eb96642272d94422604fd90d92d2c1e425caeb5c4a17565ce"
+    },
+    {
+      "path": "scripts/parar.ps1",
+      "bytes": 899,
+      "sha256": "299efe36ee52aa8957d354f1654a3a6861f76e5c7a147f013cd08447fd062383"
+    },
+    {
+      "path": "scripts/platform-owner.ts",
+      "bytes": 599,
+      "sha256": "830d938a5376ddb62fa3267098f8472bb810c027331aef2ef0c38fce9ee7d15a"
+    },
+    {
+      "path": "scripts/remover-exemplos.ts",
+      "bytes": 3327,
+      "sha256": "68f415cb4710e34c0352f39015e4fa7a7cd96220f862169f37623cf81402a0e6"
+    },
+    {
+      "path": "scripts/verificar-entrega.mjs",
+      "bytes": 1907,
+      "sha256": "c68a0335dfea8fb88fee0d39840713669cfece9e94edfd52bd4f7e5c4406e848"
+    },
+    {
+      "path": "scripts/verificar-original.ps1",
+      "bytes": 2359,
+      "sha256": "addfa0fbedce1e126a95ebba25206a51a9346327c94a896abe475492b5231f43"
+    },
+    {
+      "path": "scripts/wordpress-browser-test.mjs",
+      "bytes": 10598,
+      "sha256": "845d28f91f32b49d350b228e2924e206f7bbdbd563609677598a39840f176151"
+    },
+    {
+      "path": "server/access.ts",
+      "bytes": 5115,
+      "sha256": "13fcdd9ef6cc9acf50ff4f371a60e40902307fbe1572d929d9ea889f0037618f"
+    },
+    {
+      "path": "server/ai-provider.ts",
+      "bytes": 8065,
+      "sha256": "128b33a621154750cdd0ab0b221223bb03a1592db37ee00b3b93b2bb21d1d2f2"
+    },
+    {
+      "path": "server/assistant.ts",
+      "bytes": 4113,
+      "sha256": "943cda64e43254d22e59d92b9f6b6e70b1a78440df848c482e15c91060984611"
+    },
+    {
+      "path": "server/attribution.ts",
+      "bytes": 3917,
+      "sha256": "c8e276e3e23912544041718898e03188b468b2d3eb6590af5da42e60117f9802"
+    },
+    {
+      "path": "server/backups.ts",
+      "bytes": 7428,
+      "sha256": "e6cdcb6a996dfd952cb158feef6b7da5de58d097a4734babca2cb5d2ddd2e042"
+    },
+    {
+      "path": "server/billing.ts",
+      "bytes": 12951,
+      "sha256": "b2ec5ccfc045dec2b4a8c8560d944ce5863897bf673c874d42d3d1d7988027e6"
+    },
+    {
+      "path": "server/bookings.ts",
+      "bytes": 7610,
+      "sha256": "cc411a1f4c6b973280d9050146a74a442ed7e6d351d6aced87eff4776443f8ac"
+    },
+    {
+      "path": "server/carts.ts",
+      "bytes": 2567,
+      "sha256": "493d45e6b50bba42d4bdfb62ec5896128775179322f329b1e462c77c189e6350"
+    },
+    {
+      "path": "server/catalog-import.ts",
+      "bytes": 7882,
+      "sha256": "084fc7e9f40399db73990251b35150de298422ad26508b5bab2b70d9fac07353"
+    },
+    {
+      "path": "server/commerce-operations.ts",
+      "bytes": 13551,
+      "sha256": "6e06eceeba93df7ef8a75b152b89eaae3c1fbc853df40bcda982167f0f741340"
+    },
+    {
+      "path": "server/commercial.ts",
+      "bytes": 8557,
+      "sha256": "20d33bf2555ca9d8c0f6f8983611f29c5fc0fce51b38b71c0c5c927c4dc8cd84"
+    },
+    {
+      "path": "server/communication-links.ts",
+      "bytes": 3357,
+      "sha256": "24d033fc05a694ee12592c0279dd4b19bfe4e53f103dafab2f27c9ab8f70366d"
+    },
+    {
+      "path": "server/database.ts",
+      "bytes": 10914,
+      "sha256": "fbb52bdaa683ca533fb6c51c6d81e9c37335c1152c323e8338cb5236cb2a7821"
+    },
+    {
+      "path": "server/domain.ts",
+      "bytes": 8521,
+      "sha256": "1bc820308781e5530a7978d646edaa32136fa913517f2755f0b79a83dfe2daf5"
+    },
+    {
+      "path": "server/duplicates.ts",
+      "bytes": 1911,
+      "sha256": "9c563c58dea8c99d56339f45a821c4222ef0e7a553f1d41839b095ba37a852bf"
+    },
+    {
+      "path": "server/entitlements.ts",
+      "bytes": 1197,
+      "sha256": "bf5671dc0c08d56dfc0067d076f547a8ddb5e78145e1bcdafba91e2f8147e478"
+    },
+    {
+      "path": "server/google.ts",
+      "bytes": 14299,
+      "sha256": "3b80ac39c74d752864a4c89bac3a24901cae3772d3fc10aea53882ed6ba0b1bc"
+    },
+    {
+      "path": "server/history.ts",
+      "bytes": 1435,
+      "sha256": "1d5de8aaa3e55340dc20897702823afa766eabd8a2072274cfea10cb916a9fbb"
+    },
+    {
+      "path": "server/instance-lock.ts",
+      "bytes": 1436,
+      "sha256": "cd29448e698354a33c831d8fc43e9661c370024f0499014b43c4c26ae64c2a75"
+    },
+    {
+      "path": "server/journeys.ts",
+      "bytes": 8405,
+      "sha256": "29bc8cfd514a4a07d9130a77711fadc1b992ba6f10263e05cb1e59c88124a331"
+    },
+    {
+      "path": "server/listings.ts",
+      "bytes": 5058,
+      "sha256": "8a185e6c608b4e220d58ef12aac4b68eafa359911de9aac9aa4ce3a78cd179b1"
+    },
+    {
+      "path": "server/mfa.ts",
+      "bytes": 2415,
+      "sha256": "b3f7909317714edf040c418b56c08f24c02428ea640569b658e352c1a331d2c9"
+    },
+    {
+      "path": "server/money.ts",
+      "bytes": 766,
+      "sha256": "28537ded32dbeaacf1038acf4aa1f0b5e34388b90f0c52e83c8fb0f83e079c3d"
+    },
+    {
+      "path": "server/monitoring.ts",
+      "bytes": 2509,
+      "sha256": "4990e65a79e93ec645582053b34063b067c7af22c99ef101dccfc75a2c13d9bf"
+    },
+    {
+      "path": "server/operations.ts",
+      "bytes": 12894,
+      "sha256": "6401abd77a3a41f45fb26b7d01dcf194425bfcb75c56acd9a4b47ffe50b9a7d4"
+    },
+    {
+      "path": "server/original.ts",
+      "bytes": 8777,
+      "sha256": "1f6cf7452a9f44ba6aabc6a9b0a66daa0b5da311775ffcda0c7ada88ccd39383"
+    },
+    {
+      "path": "server/outbound.ts",
+      "bytes": 3560,
+      "sha256": "c6da9b24153888cb31e8db817e86e66c0410f1537232fd5ff434df1a2330a726"
+    },
+    {
+      "path": "server/permissions.ts",
+      "bytes": 2581,
+      "sha256": "f10612b3792b27edf47e572e81a36d2ab4ab93a9cd920e9b523fc68eb7a96e3d"
+    },
+    {
+      "path": "server/platform.ts",
+      "bytes": 16123,
+      "sha256": "942592e8ef8743be64e5ca065be4af59112ba10460c3e539705ffd45a137b5fb"
+    },
+    {
+      "path": "server/s3-backup.ts",
+      "bytes": 9724,
+      "sha256": "2b5b57c4418973bb7c5c865065cfbc9f1e0e37d633389bd5bd437a35f6b4c2cf"
+    },
+    {
+      "path": "server/security.ts",
+      "bytes": 2781,
+      "sha256": "40b148cfc511981eb34eee85a35246397932bd8aae52d3ba55b650ed2bc45d55"
+    },
+    {
+      "path": "server/server.ts",
+      "bytes": 74096,
+      "sha256": "2865a8b30994429ebd5b65596e1e8a9454358b0048665c91321fb2e7b796e914"
+    },
+    {
+      "path": "server/upgrade-backup.ts",
+      "bytes": 3687,
+      "sha256": "385c50ec03b3d1f2654bb9d4cf71f260e59fd65155fb79bce0f08de6ef7ba30a"
+    },
+    {
+      "path": "server/whatsapp.ts",
+      "bytes": 20762,
+      "sha256": "c44fd5c633a84f6d7bff8f6a49ebf32fccbf5db1255eff7832438af9fd20a7f3"
+    },
+    {
+      "path": "server/wordpress.ts",
+      "bytes": 27586,
+      "sha256": "7baa5ad8ade78185bf46a2a715a31f7112312d66820670320902c1be69aa8810"
+    },
+    {
+      "path": "STATUS-IMPLEMENTACAO.md",
+      "bytes": 5815,
+      "sha256": "8437dec3d39229e44a0ab6820da1c8397a41f886c6ba2ddbac6444ec911ea942"
+    },
+    {
+      "path": "tests/backup-external.test.ts",
+      "bytes": 4048,
+      "sha256": "9f5b7451d837fa8adbe5ce6bb5267da336d5f9efeb1ac10697f8945ec64480f1"
+    },
+    {
+      "path": "tests/commerce-workflows.test.ts",
+      "bytes": 22208,
+      "sha256": "53dd019954df6c9fbea87743e8b4bf6ba9ee8cd1c85ea184c69c8b1d3823f904"
+    },
+    {
+      "path": "tests/events-plugin-contract.php",
+      "bytes": 3339,
+      "sha256": "9d1af51e2364754e8f25292ce466e813bda5fc2fdd0b0b2a5638782efb48f350"
+    },
+    {
+      "path": "tests/evolution.test.ts",
+      "bytes": 15418,
+      "sha256": "a1fd6380df9ca0e72871c1c3620c7b239a27a39194c70354e1e32aab8f1905f7"
+    },
+    {
+      "path": "tests/fixtures.ts",
+      "bytes": 3036,
+      "sha256": "ce174c30de2cfbdfd5c09c2f46058e44f9ffdb0e74617c61803539f61a6093e2"
+    },
+    {
+      "path": "tests/flows.test.ts",
+      "bytes": 17118,
+      "sha256": "d618832d24464812d9476b12c06ba1c09f2073d28ff0ec72b962ec442406c474"
+    },
+    {
+      "path": "tests/operations.test.ts",
+      "bytes": 15524,
+      "sha256": "ca56b59a2d4c01226ff6d1bf96ac733b3054aecbb78f6d86a953bfc8a82709e8"
+    },
+    {
+      "path": "tests/plugin-contract.php",
+      "bytes": 7216,
+      "sha256": "d47ff9da3d0949427ab60b6d8d8c5707f5e7df00315882164a58d538007ea5d0"
+    },
+    {
+      "path": "tests/profile.test.ts",
+      "bytes": 2457,
+      "sha256": "1d155b79df1594f29fd03044ebe8d96db9f8464566884e368630f897ba7455d2"
+    },
+    {
+      "path": "tests/providers.test.ts",
+      "bytes": 16142,
+      "sha256": "1ce8dcff32932d29fc24ceb1b26b7ef4be453e62d216878e3781a0126d8e358d"
+    },
+    {
+      "path": "tests/store-api.test.ts",
+      "bytes": 3403,
+      "sha256": "ad1c8254c00473de00915ddbe39bb1797b1d5a9e5f1bd06a1a0e04460fc74cad"
+    },
+    {
+      "path": "tests/store-fixture.ts",
+      "bytes": 6477,
+      "sha256": "d02ee663288f8e38fec7446e6b2bb7ee132a226157d132d8dc252faf344d2fe1"
+    },
+    {
+      "path": "tests/store-layout.test.ts",
+      "bytes": 3795,
+      "sha256": "eb28919bfb4a5eab02725654776f5ca32b4e9c0c61003b71932d503d6cef78c8"
+    },
+    {
+      "path": "tests/store-plugin-contract.php",
+      "bytes": 7181,
+      "sha256": "e27fb21900f5bbd525cbb0b0050a6dbd875a21e162c4d374c74965ed972bd8af"
+    },
+    {
+      "path": "tests/upgrade.test.ts",
+      "bytes": 2069,
+      "sha256": "8220e74f429f686c55d67a5f5df8d61a642b9be22d83078c440d6206c4a0d319"
+    },
+    {
+      "path": "tests/wordpress.test.ts",
+      "bytes": 9935,
+      "sha256": "7f9f14c54609cc3ea66ce6830446a94aae0ee07460052770acada85b60d52828"
+    },
+    {
+      "path": "tests/wordpress-fixture.ts",
+      "bytes": 7103,
+      "sha256": "f2552b1690b3f854090f42bbe96417df6d1eb438f3281eb06766a8231c5263b3"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 261,
+      "sha256": "aeea9f20a963276297321f5614e757a21c205189f2643e0bbdbbeb0b92ecefc2"
+    },
+    {
+      "path": "VER-ACESSOS.cmd",
+      "bytes": 239,
+      "sha256": "7f4e729945e8cf572e3e4a17406a20e2d85bb00bcf0eb3513fa53bbe3a5911db"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/includes-configuration.php",
+      "bytes": 5070,
+      "sha256": "2a16d2c31d342f90aa7ba04f585bf2980a492efedcdfe60354dbc3fe0e80297f"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/includes-events.php",
+      "bytes": 8324,
+      "sha256": "15ae05ffba342c134f401677fe9a227189f012e6f0d988492cdd078b79848f93"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/includes-store.php",
+      "bytes": 17064,
+      "sha256": "e18eeced4a46922291935be0e1f1183eea5bc1759f0ed9b57fbeafdcd0a4137a"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/nexo-crm-connector.php",
+      "bytes": 14468,
+      "sha256": "deaee5299ff9bd91518c9b716b7887eaf7572b1058b7ad7dd170d4ccd4293ad0"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/readme.txt",
+      "bytes": 2447,
+      "sha256": "455d63f724c37522fc148c7ece9e34db5e2ac0dd6c80a10399ffb0606bd601cc"
+    },
+    {
+      "path": "wordpress/nexo-crm-connector/store-layouts.css",
+      "bytes": 4831,
+      "sha256": "b7ca29f93f325d68b3a66ce88ec0d92f5aadd78c47c0328605e021ad1ddba665"
+    }
+  ]
+}

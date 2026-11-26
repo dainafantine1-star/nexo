@@ -1,0 +1,26 @@
+[Unit]
+Description=NexoCRM single instance
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nexocrm
+Group=nexocrm
+WorkingDirectory=/opt/nexocrm
+EnvironmentFile=/etc/nexocrm/environment
+ExecStart=/usr/bin/node /opt/nexocrm/server/server.ts
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=120
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/nexocrm
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

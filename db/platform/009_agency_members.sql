@@ -1,0 +1,1 @@
+CREATE TABLE agency_members(actor_id TEXT PRIMARY KEY REFERENCES agency_users(id),role TEXT NOT NULL CHECK(role IN ('owner','staff')),permissions TEXT NOT NULL DEFAULT '[]' CHECK(json_valid(permissions)));

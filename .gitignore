@@ -1,0 +1,21 @@
+﻿node_modules/
+.data/
+.env
+.env.*
+!.env.example
+dist/
+artifacts/
+playwright-report/
+test-results/
+ACESSOS-LOCAIS.txt
+
+# Arquivos privados gerados na operação
+*.sqlite
+*.sqlite-*
+*.nexobak
+*.key
+*.log
+backups/
+software-backups/
+ACESSO-LOCAL.txt
+ACESSOS-*.txt

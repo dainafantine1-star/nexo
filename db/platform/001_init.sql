@@ -1,0 +1,11 @@
+﻿CREATE TABLE IF NOT EXISTS agencies(id TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS agency_users(id TEXT PRIMARY KEY, agency_id TEXT NOT NULL REFERENCES agencies(id), name TEXT NOT NULL, email TEXT NOT NULL UNIQUE COLLATE NOCASE, password_hash TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS workspaces(id TEXT PRIMARY KEY, agency_id TEXT NOT NULL REFERENCES agencies(id), slug TEXT NOT NULL UNIQUE, name TEXT NOT NULL, segment TEXT NOT NULL DEFAULT '', status TEXT NOT NULL DEFAULT 'active' CHECK(status IN ('active','paused')), management_allowed INTEGER NOT NULL DEFAULT 1, monthly_cents INTEGER NOT NULL DEFAULT 0 CHECK(monthly_cents >= 0), created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY, actor_id TEXT NOT NULL, agency_id TEXT NOT NULL, workspace_id TEXT, role TEXT NOT NULL CHECK(role IN ('agency','client')), csrf TEXT NOT NULL, expires_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS oauth_states(state_hash TEXT PRIMARY KEY, session_hash TEXT NOT NULL REFERENCES sessions(token_hash) ON DELETE CASCADE, workspace_id TEXT NOT NULL REFERENCES workspaces(id), verifier TEXT NOT NULL, expires_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS audit(id TEXT PRIMARY KEY, agency_id TEXT NOT NULL, workspace_id TEXT, actor_id TEXT NOT NULL, action TEXT NOT NULL, record_id TEXT, created_at TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS workspaces_agency ON workspaces(agency_id);
+CREATE INDEX IF NOT EXISTS audit_agency_date ON audit(agency_id, created_at DESC);
+CREATE INDEX IF NOT EXISTS sessions_expiration ON sessions(expires_at);
+CREATE TRIGGER IF NOT EXISTS audit_no_update BEFORE UPDATE ON audit BEGIN SELECT RAISE(ABORT, 'Audit is append only'); END;
+CREATE TRIGGER IF NOT EXISTS audit_no_delete BEFORE DELETE ON audit BEGIN SELECT RAISE(ABORT, 'Audit is append only'); END;

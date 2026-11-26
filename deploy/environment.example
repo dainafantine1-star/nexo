@@ -1,0 +1,8 @@
+NEXO_PORT=4317
+NEXO_HOSTED=true
+NEXO_PUBLIC_URL=https://crm.seu-dominio
+NEXO_DATA_DIR=/var/lib/nexocrm
+NEXO_ALLOW_LOCAL_CONNECTORS=false
+NEXO_ENABLE_LIVE_BILLING=false
+NEXO_LOG_REQUESTS=true
+NODE_ENV=production

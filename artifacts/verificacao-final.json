@@ -1,0 +1,82 @@
+{
+  "version": "0.2.0",
+  "started_at": "2026-11-26T19:45:41.192Z",
+  "checked_at": "2026-11-26T19:50:43.201Z",
+  "node": "v24.21.0",
+  "scope": "L: bancos temporários/adaptadores simulados; P: PHP com stubs. Nenhuma conta real ou sandbox autenticado.",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Typecheck",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Testes API/domínio",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Build e plugin instalável",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "PHP lint includes-configuration.php",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "PHP lint includes-events.php",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "PHP lint includes-store.php",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "PHP lint nexo-crm-connector.php",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Contratos PHP core, loja, configuração e eventos",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Edge browser-test",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Edge wordpress-browser-test",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Edge evolution-browser-test",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Edge layout-browser-test",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    }
+  ]
+}

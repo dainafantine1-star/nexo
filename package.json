@@ -1,0 +1,24 @@
+{
+  "name": "nexo-crm",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/server.ts",
+    "dev": "node --watch --env-file-if-exists=.env server/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 tests/*.test.ts",
+    "build": "node scripts/build.mjs",
+    "test:browser": "node scripts/browser-test.mjs && node scripts/wordpress-browser-test.mjs && node scripts/evolution-browser-test.mjs && node scripts/layout-browser-test.mjs",
+    "build:plugin": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-plugin.ps1",
+    "test:wordpress": "node --test tests/wordpress.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^24.0.0",
+    "@playwright/test": "^1.56.0"
+  }
+}

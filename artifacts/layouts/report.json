@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "moda: imagens locais, seis produtos, categoria, busca, detalhes, carrinho/quantidades e responsividade",
+    "hospitalar: imagens locais, seis produtos, categoria, busca, detalhes, carrinho/quantidades e responsividade",
+    "ferramentas: imagens locais, seis produtos, categoria, busca, detalhes, carrinho/quantidades e responsividade",
+    "Galeria sem WordPress: filtro, iframe funcional, celular, escolha persistida após recarregar",
+    "Modelo escolhido preenche editor, rascunho não publica e confirmação publica no adaptador WordPress"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "evidence": "Edge com bancos temporários e adaptador WordPress simulado. Sem site real configurado."
+}

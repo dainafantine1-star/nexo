@@ -1,0 +1,2 @@
+CREATE TABLE commerce_records(kind TEXT NOT NULL CHECK(kind IN ('products','orders','customers')),remote_id INTEGER NOT NULL,data TEXT NOT NULL CHECK(json_valid(data)),synced_at TEXT NOT NULL,PRIMARY KEY(kind,remote_id));
+CREATE TABLE commerce_actions(id TEXT PRIMARY KEY,actor_id TEXT NOT NULL,fingerprint TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN ('processing','done','uncertain','failed')),response TEXT,created_at TEXT NOT NULL);

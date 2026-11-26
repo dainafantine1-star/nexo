@@ -1,0 +1,1 @@
+CREATE TABLE duplicate_decisions(first_id TEXT NOT NULL REFERENCES records(id),second_id TEXT NOT NULL REFERENCES records(id),decision TEXT NOT NULL,reason TEXT NOT NULL,actor_id TEXT NOT NULL,created_at TEXT NOT NULL,PRIMARY KEY(first_id,second_id));

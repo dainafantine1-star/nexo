@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge",
+  "checks": [
+    "Perfil próprio atualizado com senha, sem mudança de função",
+    "Catálogo com 130 produtos: página 2 e busca no servidor fora da primeira página",
+    "Ajuste negativo com confirmação e estoque persistido na fonte simulada",
+    "Duplicados revisados sem fusão e pedido consultado na ficha por identidade",
+    "Histórico de 120 mensagens paginado por conversa",
+    "Rascunho, publicação e recuperação pelo painel; contrato PHP verificado separadamente",
+    "Gateway atualizado sem expor/apagar segredo; notificação alterada no adaptador",
+    "Página WordPress criada pelo painel com rascunho persistido",
+    "Assinatura não configurada exibida sem recebimento fictício",
+    "Acesso da plataforma separado com TOTP e estado honesto do backup externo"
+  ],
+  "errors": [],
+  "evidence": "Local com bancos temporários e adaptadores simulados. Nenhuma loja/conta real foi operada."
+}

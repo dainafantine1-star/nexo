@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "browser": "Microsoft Edge",
+  "checks": [
+    "Login agência e carteira",
+    "Contato criado pela interface e persistido após recarga",
+    "Oportunidade movida de etapa",
+    "Artigo ensinado e consultado pelo assistente com fonte",
+    "Compromisso salvo e exibido na agenda",
+    "Vitrine publicada, compra de teste e pedido no CRM",
+    "Integração ausente comunica configuração necessária",
+    "Assistente consultou estoque real e criou tarefa somente após confirmação",
+    "Acompanhamento programado pela tela e encerrado após resposta registrada",
+    "Agenda pública reservou, persistiu após recarregar, reagendou e cancelou no banco correto",
+    "Layout móvel sem rolagem horizontal e login de cliente restrito ao próprio ambiente"
+  ],
+  "page_errors": [],
+  "external_services": "Google e IA sem credenciais reais; somente configuração local verificada"
+}

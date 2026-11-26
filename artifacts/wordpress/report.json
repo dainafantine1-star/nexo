@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checks": [
+    "Inicialização real sem clientes ou produtos fictícios",
+    "Plugin instalável baixado pelo ambiente autenticado",
+    "Conexão, identidade do plugin e primeira sincronização pela tela",
+    "Cadastro de produto, imagem, estoque e mudança de preço confirmados na API do site",
+    "Produto variável, atributo e variação cadastrados no site",
+    "Andamento, nota e entrega alterados pelo painel",
+    "Solicitação de reembolso enviada uma vez ao endpoint da loja",
+    "Relatório financeiro descontou o reembolso e exportou CSV",
+    "Tela móvel sem rolagem horizontal"
+  ],
+  "errors": [],
+  "external_site": "Respostas WooCommerce simuladas; site do usuário não conectado."
+}
