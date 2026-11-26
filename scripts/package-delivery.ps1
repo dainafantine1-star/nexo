@@ -3,16 +3,16 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $nexoRoot = [IO.Path]::GetFullPath((Split-Path -Parent $PSScriptRoot))
 $nexoReport = Get-Content -LiteralPath (Join-Path $nexoRoot 'artifacts\verificacao-final.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-if ($nexoReport.status -ne 'passed' -or $nexoReport.checks.Count -ne 12) { throw 'Execute a verificação completa antes de empacotar.' }
+if ($nexoReport.status -ne 'passed' -or $nexoReport.checks.Count -ne 13) { throw 'Execute a verificação completa antes de empacotar.' }
 $nexoFiles = [Collections.Generic.List[string]]::new()
 foreach ($nexoDirectory in @('server','public','db','tests','scripts','deploy','dist\public')) {
   foreach ($nexoFile in [IO.Directory]::EnumerateFiles((Join-Path $nexoRoot $nexoDirectory),'*',[IO.SearchOption]::AllDirectories)) { $nexoFiles.Add($nexoFile.Substring($nexoRoot.Length+1).Replace('\','/')) }
 }
 foreach ($nexoRelative in @('package.json','package-lock.json','tsconfig.json','.gitignore','.env.example','AGENTS.md','README.md','PLANO-EXECUCAO.md','MATRIZ-ACEITE.md','STATUS-IMPLEMENTACAO.md','INICIAR-NEXOCRM.cmd','PARAR-NEXOCRM.cmd','VER-ACESSOS.cmd','CRIAR-BACKUP.cmd','downloads/nexo-crm-connector.zip')) { $nexoFiles.Add($nexoRelative) }
 foreach ($nexoFile in [IO.Directory]::EnumerateFiles((Join-Path $nexoRoot 'wordpress\nexo-crm-connector'),'*',[IO.SearchOption]::AllDirectories)) { $nexoFiles.Add($nexoFile.Substring($nexoRoot.Length+1).Replace('\','/')) }
-foreach ($nexoDoc in @('ARQUITETURA.md','OPERACAO.md','INTEGRACOES.md','HOMOLOGACAO.md','CONTRATOS-PROVEDORES.md','VERIFICACAO.md','CRM-ORIGINAL.md','EVOLUCAO-LOCAL.md','MODELOS-DE-LOJA.md')) { $nexoFiles.Add('docs/'+$nexoDoc) }
-foreach ($nexoEvidence in @('artifacts/verificacao-final.json','artifacts/instalacao-local.json','artifacts/browser-report.json','artifacts/wordpress/report.json','artifacts/evolution/report.json','artifacts/inventario-origem.json','artifacts/layouts/report.json')) { $nexoFiles.Add($nexoEvidence) }
-foreach ($nexoFolder in @('artifacts','artifacts/wordpress','artifacts/evolution','artifacts/layouts')) { foreach ($nexoFile in [IO.Directory]::EnumerateFiles((Join-Path $nexoRoot $nexoFolder),'*.png',[IO.SearchOption]::TopDirectoryOnly)) { if ([IO.Path]::GetFileName($nexoFile) -notmatch 'falha') { $nexoFiles.Add($nexoFile.Substring($nexoRoot.Length+1).Replace('\','/')) } } }
+foreach ($nexoDoc in @('ARQUITETURA.md','OPERACAO.md','INTEGRACOES.md','HOMOLOGACAO.md','CONTRATOS-PROVEDORES.md','VERIFICACAO.md','CRM-ORIGINAL.md','EVOLUCAO-LOCAL.md','MODELOS-DE-LOJA.md','DIAGNOSTICO-LOGIN-ONLINE.md')) { $nexoFiles.Add('docs/'+$nexoDoc) }
+foreach ($nexoEvidence in @('artifacts/verificacao-final.json','artifacts/instalacao-local.json','artifacts/browser-report.json','artifacts/wordpress/report.json','artifacts/evolution/report.json','artifacts/inventario-origem.json','artifacts/layouts/report.json','artifacts/login/report.json')) { $nexoFiles.Add($nexoEvidence) }
+foreach ($nexoFolder in @('artifacts','artifacts/wordpress','artifacts/evolution','artifacts/layouts','artifacts/login')) { foreach ($nexoFile in [IO.Directory]::EnumerateFiles((Join-Path $nexoRoot $nexoFolder),'*.png',[IO.SearchOption]::TopDirectoryOnly)) { if ([IO.Path]::GetFileName($nexoFile) -notmatch 'falha') { $nexoFiles.Add($nexoFile.Substring($nexoRoot.Length+1).Replace('\','/')) } } }
 $nexoManifestFiles = @()
 foreach ($nexoRelative in ($nexoFiles | Sort-Object -Unique)) {
  if ($nexoRelative -match '(^|/)(\.data|node_modules|\.git|\.env|runtime|backups)(/|$)' -or $nexoRelative -match '\.(sqlite|nexobak|key|log)$' -or $nexoRelative -match 'ACESSOS?-') { throw ('Arquivo privado recusado: '+$nexoRelative) }

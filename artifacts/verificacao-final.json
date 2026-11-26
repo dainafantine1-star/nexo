@@ -1,7 +1,7 @@
 {
   "version": "0.2.0",
-  "started_at": "2026-11-26T19:45:41.192Z",
-  "checked_at": "2026-11-26T19:50:43.201Z",
+  "started_at": "2026-11-26T21:11:24.361Z",
+  "checked_at": "2026-11-26T21:17:35.433Z",
   "node": "v24.21.0",
   "scope": "L: bancos temporários/adaptadores simulados; P: PHP com stubs. Nenhuma conta real ou sandbox autenticado.",
   "status": "passed",
@@ -74,6 +74,12 @@
     },
     {
       "name": "Edge layout-browser-test",
+      "status": "passed",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "Edge login-browser-test",
       "status": "passed",
       "exit_code": 0,
       "error": null

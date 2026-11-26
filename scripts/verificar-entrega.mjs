@@ -6,5 +6,5 @@ const testOutput=run('Testes API/domínio',node,['--test','--test-concurrency=1'
 run('Build e plugin instalável',node,['scripts/build.mjs']);
 for(const file of readdirSync('wordpress/nexo-crm-connector').filter(f=>f.endsWith('.php')))run('PHP lint '+file,php,['-l',join('wordpress/nexo-crm-connector',file)]);
 run('Contratos PHP core, loja, configuração e eventos',php,['tests/events-plugin-contract.php']);
-for(const name of['browser-test','wordpress-browser-test','evolution-browser-test','layout-browser-test'])run('Edge '+name,node,['scripts/'+name+'.mjs']);
+for(const name of['browser-test','wordpress-browser-test','evolution-browser-test','layout-browser-test','login-browser-test'])run('Edge '+name,node,['scripts/'+name+'.mjs']);
 console.log('\nEntrega verificada. Relatório: artifacts/verificacao-final.json');

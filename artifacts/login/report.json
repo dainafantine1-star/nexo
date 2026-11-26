@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "404 texto da hospedagem vira mensagem clara, sem SyntaxError nem sucesso falso",
+    "Cliente entra com ambiente e senha corretos quando a API responde; consulta o próprio ambiente"
+  ],
+  "errors": [],
+  "scope": "Edge com banco temporário, resposta 404 interceptada e login real na API local de teste."
+}
